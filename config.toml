@@ -34,7 +34,6 @@ socials = [
 menu = [
   { name = "Home", url = "/", weight = 1 },
   { name = "Posts", url = "/posts", weight = 2 },
-  { name = "Papers", url = "/papers", weight = 3 },
   { name = "About", url = "/about", weight = 4 },
   { name = "Projects", url = "/projects", weight = 5 },
   { name = "Résumé", url = "/resume", weight = 6 },

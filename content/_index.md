@@ -104,12 +104,6 @@ Durable engineering notes.
 </div>
 
 <div class="nav-card">
-<span>📚 Research Papers</span>
-<p>Research papers and academic work</p>
-<a href="/papers" class="nav-link">Research Papers →</a>
-</div>
-
-<div class="nav-card">
 <span>📄 Résumé</span>
 <p>Professional experience and skills</p>
 <a href="/resume" class="nav-link">View Résumé →</a>

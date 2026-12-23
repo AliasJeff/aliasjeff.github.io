@@ -17,7 +17,7 @@ M.S. student in Software Engineering at Xidian University. My research focuses o
 - **Retrieval-Augmented Recommendation** — transferring LLM semantic knowledge into generative recommender frameworks
 - **Sequential Recommendation** — modeling interest structure, drift, and multi-scale temporal dynamics
 
-Recent work has been submitted to KDD 2027 and AAAI 2027. See [Papers](/papers) for details.
+Recent work has been submitted to KDD 2027 and AAAI 2027.
 
 ---
 
